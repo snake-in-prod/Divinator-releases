@@ -68,8 +68,8 @@ Zielona ramka = najwięcej warte z odczytanych, a nad listą jest suma. „?” 
 
 ### Podział łupu
 
-Ustawienia → „Podział łupu” albo menu ikony. Wpisz waluty (albo zaznacz „Dodawaj przyciskiem z gry”, najedź na stack w skrytce
-i wciśnij swój przycisk), dopisz osoby z wagą udziału i zwrotem kosztów. Program liczy wartość z poe.ninja i pokazuje, kto komu
+Ustawienia → „Podział łupu” albo menu ikony. Wpisz waluty albo w grze najedź na stack w skrytce i wciśnij **F1**
+(osobny „Przycisk podziału łupu”, zmienisz w ustawieniach; okno nie musi być otwarte). Dopisz osoby z wagą udziału i zwrotem kosztów. Program liczy wartość z poe.ninja i pokazuje, kto komu
 co daje (całymi sztukami, od najcenniejszych). „Nowa wspólna sesja” daje kod: reszta party dołącza i każdy wpisuje to, co ma u siebie.
 Program niczego nie czyta ze skrytki.
 
@@ -109,7 +109,7 @@ where you pick mods (prefix/suffix, tiers), totals, DPS, defences and min/max ra
 against your item, with an estimated value of your item, suspiciously cheap listings flagged, and a click-to-copy message to the seller.
 Press the key twice on currency for the live GGG exchange rate. Watched prices notify you from the tray. GGG rate limits are respected.
 
-Loot split: enter currency (or add stacks with the hotkey), people, share weights and costs; it shows who gives what to whom, locally or in a shared session with a code.
+Loot split: enter currency (or hover stacks and press F1, a separate configurable hotkey), people, share weights and costs; it shows who gives what to whom, locally or in a shared session with a code.
 The app talks to divinator.herpai.cloud only for announcements, a cached GGG mod list, shared loot-split sessions (deleted after 24 h) and error reports you send yourself. No IP addresses are stored.
 
 One press = at most one Ctrl+C and one clipboard or screen read. No game memory or files are read.
