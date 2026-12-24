@@ -71,7 +71,8 @@ Zielona ramka = najwięcej warte z odczytanych, a nad listą jest suma. „?” 
 Ustawienia → „Podział łupu” albo menu ikony. Wpisz waluty albo w grze najedź na stack w skrytce i wciśnij **F1**
 (osobny „Przycisk podziału łupu”, zmienisz w ustawieniach; okno nie musi być otwarte). Dopisz osoby z wagą udziału i zwrotem kosztów. Program liczy wartość z poe.ninja i pokazuje, kto komu
 co daje (całymi sztukami, od najcenniejszych). „Nowa wspólna sesja” daje kod: reszta party dołącza i każdy wpisuje to, co ma u siebie.
-Program niczego nie czyta ze skrytki.
+**Wszystko leży w jednym schowku (np. gildii)**: każdy skanuje swoje, łup trafia do wspólnego guild stasha, a program pokazuje,
+co kto bierze ze schowka i ile wniósł. Lista i sesja zostają po restarcie i aktualizacji. Program niczego nie czyta ze skrytki.
 
 ### Serwer Divinatora i prywatność
 
