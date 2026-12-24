@@ -66,6 +66,20 @@ Zielona ramka = najwięcej warte z odczytanych, a nad listą jest suma. „?” 
 - Nie działa w grze? Jeśli gra jest uruchomiona jako administrator, uruchom tak samo `Divinator.exe`.
 - Ustawienia z PoE2 Cena 1.5 przenoszą się same.
 
+### Podział łupu
+
+Ustawienia → „Podział łupu” albo menu ikony. Wpisz waluty (albo zaznacz „Dodawaj przyciskiem z gry”, najedź na stack w skrytce
+i wciśnij swój przycisk), dopisz osoby z wagą udziału i zwrotem kosztów. Program liczy wartość z poe.ninja i pokazuje, kto komu
+co daje (całymi sztukami, od najcenniejszych). „Nowa wspólna sesja” daje kod: reszta party dołącza i każdy wpisuje to, co ma u siebie.
+Program niczego nie czyta ze skrytki.
+
+### Serwer Divinatora i prywatność
+
+Program łączy się z `divinator.herpai.cloud` tylko po to, żeby: sprawdzić ogłoszenia (przy starcie i co 6 godzin), pobrać kopię
+listy modów GGG i obsłużyć wspólną sesję podziału łupu (nazwa, którą wpiszesz, i dodane przedmioty; sesja znika po 24 godzinach).
+Zgłoszenie błędu wysyła się tylko po kliknięciu „Wyślij zgłoszenie błędu”, z podglądem tego, co pójdzie. Serwer nie zapisuje
+adresów IP. Gdy serwer nie odpowiada, wszystko poza wspólną sesją działa jak wcześniej.
+
 ## Zasady
 
 - Jedno wciśnięcie przycisku = najwyżej jedno Ctrl+C (albo Ctrl+Alt+C) i jeden odczyt schowka albo ekranu. Nic nie dzieje się samo, na timerze ani po ruchu myszy.
@@ -94,6 +108,9 @@ Uniques and rares are priced on the GGG trade site: uniques get a quick popup (p
 where you pick mods (prefix/suffix, tiers), totals, DPS, defences and min/max ranges (default ±5%). Results are a comparison table
 against your item, with an estimated value of your item, suspiciously cheap listings flagged, and a click-to-copy message to the seller.
 Press the key twice on currency for the live GGG exchange rate. Watched prices notify you from the tray. GGG rate limits are respected.
+
+Loot split: enter currency (or add stacks with the hotkey), people, share weights and costs; it shows who gives what to whom, locally or in a shared session with a code.
+The app talks to divinator.herpai.cloud only for announcements, a cached GGG mod list, shared loot-split sessions (deleted after 24 h) and error reports you send yourself. No IP addresses are stored.
 
 One press = at most one Ctrl+C and one clipboard or screen read. No game memory or files are read.
 The screenshot is read by the built-in Windows OCR in memory only and is never saved or sent anywhere.
