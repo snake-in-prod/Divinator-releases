@@ -66,6 +66,14 @@ Zielona ramka = najwięcej warte z odczytanych, a nad listą jest suma. „?” 
 - Nie działa w grze? Jeśli gra jest uruchomiona jako administrator, uruchom tak samo `Divinator.exe`.
 - Ustawienia z PoE2 Cena 1.5 przenoszą się same.
 
+### Ocena mapek (waystone'y)
+
+Najedź na waystone i wciśnij przycisk cen: od razu widzisz **SUPER / DOBRA / SŁABA** i punkty 0–100, bez internetu.
+Liczą się Item Rarity, Monster Rarity, Pack Size i Monster Effectiveness (progi i wagi w Ustawienia → „Ocena mapek”;
+domyślnie 25 / 18 / 15 / 30 %). Każdy mod waystone'a dokłada stałą wartość, np. jeden mod na rarity to 10–16 %.
+Dymek pokazuje też szacunkowy mnożnik lootu, groźne mody na czerwono (np. -max res, Temporal Chains, Ignited Ground;
+listę zmienisz) i licznik mapek z tej sesji. Drugie wciśnięcie na tej samej mapce = cena na rynku GGG.
+
 ### Podział łupu
 
 Ustawienia → „Podział łupu” albo menu ikony. Wpisz waluty albo w grze najedź na stack w skrytce i wciśnij **F1**
@@ -110,6 +118,7 @@ where you pick mods (prefix/suffix, tiers), totals, DPS, defences and min/max ra
 against your item, with an estimated value of your item, suspiciously cheap listings flagged, and a click-to-copy message to the seller.
 Press the key twice on currency for the live GGG exchange rate. Watched prices notify you from the tray. GGG rate limits are respected.
 
+Map rating: hover a waystone and press the price key for an instant **SUPER / GOOD / WEAK** verdict with 0–100 points (no internet), from Item Rarity, Monster Rarity, Pack Size and Monster Effectiveness with your own thresholds and weights, an estimated loot multiplier, dangerous mods in red and a session counter. Press again for the trade price.
 Loot split: enter currency (or hover stacks and press F1, a separate configurable hotkey), people, share weights and costs; it shows who gives what to whom, locally or in a shared session with a code.
 The app talks to divinator.herpai.cloud only for announcements, a cached GGG mod list, shared loot-split sessions (deleted after 24 h) and error reports you send yourself. No IP addresses are stored.
 
